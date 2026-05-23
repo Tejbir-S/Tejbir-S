@@ -5,13 +5,14 @@ I am Computer Science and Information Security major, as well as a Philosophy an
 - **What I Did:** The components I spent my time working on were the Anomaly Detection (breif overview of transactions and if a case needs further AI review) and the Case Management portion (thorough AI analysis that describes the case and identifies if human escalation is necessary)
 - **Repository Link:** https://github.com/jhsklover/ai-capstone-financial-fraud-detection-system
 - **Demo Video:** https://docs.google.com/videos/d/1nUdpPK07XQ4iTzXb-0nVqYDezkkCY1DumCLjdDmt9D4/edit?usp=sharing
+- **My Prompt Log (how I used AI tools through this project):** https://github.com/jhsklover/ai-capstone-financial-fraud-detection-system/blob/main/prompt-log-Tejbir.md
 ## What I Work With
 - n&n
 - Groq
 - Hugging Face
 - Airtable
 - GitHub
-- Gemini
+- ChatGPT
 ## Currently Learning 
 - Cloud cybersecurity
 - Beneficial AI influence in non-technical fields
